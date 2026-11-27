@@ -10,6 +10,8 @@
 - B안 정렬: 앞부분이 맞는 것을 전부 모아 정확히 같은 것 → 인기순 10개, 저자 인기도는 책 인기도 합 (확인됨)
 - 방식은 설정으로 고름: AUTOCOMPLETE_MODE=baseline | prefix (| table), 기준선 코드는 지우지 않음 (확인됨)
 - DB 변경은 db/scenarios/ac_*_up.sql · _down.sql 로 짝을 맞춤 (가정)
+- 검색창: AUTOCOMPLETE_CLIENT=baseline | debounce | cancel, 한글 조합 중에도 debounce로 요청 (확인됨: 지금 고치자)
+- C안: 모든 제목 · 저자를 담은 구체화된 뷰 autocomplete_terms, REFRESH CONCURRENTLY로 갱신 (확인됨: A 전부 담기, B 구체화된 뷰)
 
 ## 파일 계획
 - experiments/monorepo/search-1m/app/lib/books.ts

@@ -13,15 +13,41 @@ export type AutocompleteItem = { type: "title" | "author"; text: string };
 // - baseline: 기준선 (제목 · 저자 ILIKE 'q%', 인덱스 없음, 정렬 없음)
 // - prefix: 도서 표 + lower() 접두 인덱스, 앞부분이 맞는 것을 전부 모아 "정확히 같은 것 → 인기순" 10개
 //   (DB: db/scenarios/ac_prefix_up.sql)
-export type AutocompleteMode = "baseline" | "prefix";
+// - table: 자동완성 전용 표(구체화된 뷰), 인기도를 미리 계산해 둠 (DB: db/scenarios/ac_table_up.sql)
+export type AutocompleteMode = "baseline" | "prefix" | "table";
 export const AUTOCOMPLETE_MODE: AutocompleteMode =
-  process.env.AUTOCOMPLETE_MODE === "prefix" ? "prefix" : "baseline";
+  process.env.AUTOCOMPLETE_MODE === "prefix" || process.env.AUTOCOMPLETE_MODE === "table"
+    ? process.env.AUTOCOMPLETE_MODE
+    : "baseline";
 export const AUTOCOMPLETE_LIMIT = 10;
 
 export async function autocomplete(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
   if (!q) return { query: q, items: [] };
   if (AUTOCOMPLETE_MODE === "prefix") return autocompletePrefix(q);
+  if (AUTOCOMPLETE_MODE === "table") return autocompleteTable(q);
   return autocompleteBaseline(q);
+}
+
+// table: 전용 표 하나에서 찾는다. 저자 인기도 합을 미리 계산해 두어, prefix의 표 세 개 잇기가 없다
+// 제목과 저자가 같은 글자면(예: 한강) 정렬 뒤 하나만 남기려고 넉넉히 가져온다
+async function autocompleteTable(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
+  const lowered = q.toLowerCase();
+  const rows = await dq<{ type: "title" | "author"; text: string }>(
+    "전용 표 후보",
+    `SELECT type, text FROM autocomplete_terms
+     WHERE lower_text LIKE $1
+     ORDER BY lower_text = $2 DESC, pop DESC, text
+     LIMIT ${AUTOCOMPLETE_LIMIT * 2}`,
+    [escapeLike(lowered) + "%", lowered],
+  );
+  const seen = new Set<string>();
+  const items: AutocompleteItem[] = [];
+  for (const r of rows.rows) {
+    if (seen.has(r.text)) continue;
+    seen.add(r.text);
+    items.push({ type: r.type, text: r.text });
+  }
+  return { query: q, items: items.slice(0, AUTOCOMPLETE_LIMIT) };
 }
 
 // prefix: 접두 인덱스(lower(x) text_pattern_ops)는 LIKE 'q%'에만 쓰여서, 대소문자는 양쪽을 lower()로 맞춘다
