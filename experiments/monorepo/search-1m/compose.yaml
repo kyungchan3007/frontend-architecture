@@ -46,6 +46,8 @@ services:
       DIAG_ENABLED: ${DIAG_ENABLED:-0}
       # 자동완성 방식 (#90): baseline | prefix
       AUTOCOMPLETE_MODE: ${AUTOCOMPLETE_MODE:-baseline}
+      # 자동완성 요청 방식 (#90): baseline | debounce | cancel
+      AUTOCOMPLETE_CLIENT: ${AUTOCOMPLETE_CLIENT:-baseline}
     ports:
       - "127.0.0.1:3000:3000"
     cpus: 2
