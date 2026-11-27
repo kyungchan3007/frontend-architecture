@@ -44,6 +44,8 @@ services:
       DATABASE_URL: postgres://bench:bench-local-only@db:5432/books
       NEXT_TELEMETRY_DISABLED: "1"
       DIAG_ENABLED: ${DIAG_ENABLED:-0}
+      # 자동완성 방식 (#90): baseline | prefix
+      AUTOCOMPLETE_MODE: ${AUTOCOMPLETE_MODE:-baseline}
     ports:
       - "127.0.0.1:3000:3000"
     cpus: 2
