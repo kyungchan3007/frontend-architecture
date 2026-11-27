@@ -1,0 +1,500 @@
+db-1  | 2026-11-27 11:32:33.277 UTC [70] LOG:  duration: 2909.453 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:34.075 UTC [68] LOG:  duration: 3505.433 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:34.174 UTC [67] LOG:  duration: 3507.895 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:34.266 UTC [70] LOG:  duration: 794.074 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:34.285 UTC [68] LOG:  duration: 208.519 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:34.577 UTC [70] LOG:  duration: 308.558 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:34.765 UTC [72] LOG:  duration: 3379.565 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:34.975 UTC [73] LOG:  duration: 3593.320 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.082 UTC [68] LOG:  duration: 795.764 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.173 UTC [64] LOG:  duration: 3601.034 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.274 UTC [69] LOG:  duration: 3703.313 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.280 UTC [66] LOG:  duration: 3502.940 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.380 UTC [72] LOG:  duration: 611.892 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.381 UTC [71] LOG:  duration: 3600.826 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.473 UTC [65] LOG:  duration: 3591.398 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.872 UTC [72] LOG:  duration: 490.547 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:35.873 UTC [71] LOG:  duration: 492.197 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:36.174 UTC [72] LOG:  duration: 290.460 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:36.778 UTC [68] LOG:  duration: 1695.449 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:36.983 UTC [68] LOG:  duration: 201.036 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:37.087 UTC [66] LOG:  duration: 1506.925 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:37.875 UTC [69] LOG:  duration: 2598.468 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:37.875 UTC [67] LOG:  duration: 3697.268 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:38.090 UTC [66] LOG:  duration: 822.590 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:38.284 UTC [73] LOG:  duration: 3301.898 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:38.373 UTC [70] LOG:  duration: 3706.897 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:38.582 UTC [65] LOG:  duration: 3104.948 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:38.991 UTC [73] LOG:  duration: 617.471 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:39.181 UTC [66] LOG:  duration: 994.208 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:39.273 UTC [70] LOG:  duration: 889.080 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:39.279 UTC [64] LOG:  duration: 3900.937 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:39.390 UTC [66] LOG:  duration: 205.685 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:39.767 UTC [71] LOG:  duration: 3891.961 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:39.867 UTC [72] LOG:  duration: 3689.240 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:39.885 UTC [70] LOG:  duration: 609.887 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:40.177 UTC [66] LOG:  duration: 594.371 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:40.178 UTC [71] LOG:  duration: 410.151 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:40.181 UTC [72] LOG:  duration: 307.664 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:40.285 UTC [65] LOG:  duration: 1702.192 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:40.479 UTC [72] LOG:  duration: 291.374 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:40.579 UTC [73] LOG:  duration: 1498.980 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:40.692 UTC [66] LOG:  duration: 513.538 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:40.788 UTC [73] LOG:  duration: 207.443 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.082 UTC [71] LOG:  duration: 892.631 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.085 UTC [67] LOG:  duration: 3208.568 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.187 UTC [68] LOG:  duration: 4200.495 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.190 UTC [72] LOG:  duration: 704.551 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.487 UTC [68] LOG:  duration: 298.993 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.679 UTC [66] LOG:  duration: 901.784 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.682 UTC [73] LOG:  duration: 695.681 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.690 UTC [67] LOG:  duration: 601.629 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.779 UTC [71] LOG:  duration: 695.903 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.871 UTC [69] LOG:  duration: 3986.479 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:41.990 UTC [71] LOG:  duration: 210.182 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:42.086 UTC [72] LOG:  duration: 519.411 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:42.383 UTC [67] LOG:  duration: 609.382 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:42.691 UTC [71] LOG:  duration: 616.674 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:42.991 UTC [72] LOG:  duration: 813.761 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:43.175 UTC [64] LOG:  duration: 3895.619 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:43.678 UTC [71] LOG:  duration: 983.083 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:43.790 UTC [70] LOG:  duration: 3803.699 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:43.990 UTC [72] LOG:  duration: 897.934 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:44.077 UTC [64] LOG:  duration: 699.583 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:44.082 UTC [65] LOG:  duration: 3794.184 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:45.482 UTC [73] LOG:  duration: 3799.536 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:45.770 UTC [66] LOG:  duration: 4083.921 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:45.788 UTC [69] LOG:  duration: 3713.394 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:45.791 UTC [68] LOG:  duration: 4020.873 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:45.883 UTC [67] LOG:  duration: 3408.777 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:46.475 UTC [69] LOG:  duration: 499.288 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:47.292 UTC [67] LOG:  duration: 1408.481 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:47.479 UTC [72] LOG:  duration: 3488.485 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:47.680 UTC [70] LOG:  duration: 3612.978 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:47.685 UTC [71] LOG:  duration: 3999.812 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:47.781 UTC [64] LOG:  duration: 3597.227 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:47.872 UTC [65] LOG:  duration: 3786.281 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:47.890 UTC [72] LOG:  duration: 404.436 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:48.375 UTC [65] LOG:  duration: 502.513 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:48.581 UTC [68] LOG:  duration: 2704.159 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:48.585 UTC [70] LOG:  duration: 904.874 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:49.274 UTC [73] LOG:  duration: 3791.227 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:49.282 UTC [64] LOG:  duration: 1500.373 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:49.480 UTC [66] LOG:  duration: 3709.273 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:49.769 UTC [68] LOG:  duration: 786.119 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:50.079 UTC [73] LOG:  duration: 793.348 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:50.393 UTC [69] LOG:  duration: 3914.700 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:50.474 UTC [67] LOG:  duration: 3106.983 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:50.478 UTC [64] LOG:  duration: 992.889 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:51.676 UTC [71] LOG:  duration: 3911.021 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:52.084 UTC [72] LOG:  duration: 3898.107 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:52.280 UTC [65] LOG:  duration: 3902.187 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:52.487 UTC [72] LOG:  duration: 302.459 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:52.490 UTC [65] LOG:  duration: 200.367 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:52.781 UTC [70] LOG:  duration: 4192.849 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:52.793 UTC [65] LOG:  duration: 301.822 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:53.175 UTC [71] LOG:  duration: 1492.587 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:53.385 UTC [66] LOG:  duration: 3812.846 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:53.576 UTC [72] LOG:  duration: 990.268 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:53.793 UTC [68] LOG:  duration: 4019.422 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:53.967 UTC [73] LOG:  duration: 3880.412 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:53.972 UTC [67] LOG:  duration: 3489.492 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:54.183 UTC [64] LOG:  duration: 3704.599 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:54.582 UTC [73] LOG:  duration: 612.904 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:54.682 UTC [67] LOG:  duration: 709.638 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:54.689 UTC [69] LOG:  duration: 4100.241 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:55.073 UTC [64] LOG:  duration: 700.376 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:55.081 UTC [73] LOG:  duration: 394.212 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:55.293 UTC [67] LOG:  duration: 610.036 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:55.586 UTC [70] LOG:  duration: 2804.119 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:55.884 UTC [64] LOG:  duration: 701.830 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:55.989 UTC [73] LOG:  duration: 906.183 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:56.374 UTC [64] LOG:  duration: 488.124 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:56.785 UTC [65] LOG:  duration: 3805.486 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:56.981 UTC [66] LOG:  duration: 3594.518 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:57.072 UTC [64] LOG:  duration: 696.374 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:57.276 UTC [71] LOG:  duration: 3893.628 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:57.577 UTC [72] LOG:  duration: 3895.486 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:57.666 UTC [68] LOG:  duration: 3872.698 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:57.667 UTC [65] LOG:  duration: 880.299 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.182 UTC [64] LOG:  duration: 1108.248 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.182 UTC [71] LOG:  duration: 893.353 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.571 UTC [71] LOG:  duration: 387.156 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.576 UTC [65] LOG:  duration: 889.539 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.587 UTC [69] LOG:  duration: 3805.057 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.687 UTC [68] LOG:  duration: 1011.915 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.881 UTC [69] LOG:  duration: 293.110 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.881 UTC [64] LOG:  duration: 614.217 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:58.975 UTC [66] LOG:  duration: 1908.826 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.290 UTC [65] LOG:  duration: 699.232 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.294 UTC [70] LOG:  duration: 3706.874 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.370 UTC [71] LOG:  duration: 793.373 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.478 UTC [67] LOG:  duration: 4008.126 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.485 UTC [68] LOG:  duration: 711.984 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.490 UTC [66] LOG:  duration: 509.314 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.491 UTC [65] LOG:  duration: 200.668 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.684 UTC [73] LOG:  duration: 3693.295 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:32:59.768 UTC [66] LOG:  duration: 200.657 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.083 UTC [68] LOG:  duration: 596.751 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.280 UTC [67] LOG:  duration: 795.915 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.371 UTC [64] LOG:  duration: 1483.508 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.371 UTC [66] LOG:  duration: 603.116 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.489 UTC [65] LOG:  duration: 997.421 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.564 UTC [68] LOG:  duration: 479.495 ms  execute <unnamed>: SELECT name FROM authors WHERE name ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.577 UTC [73] LOG:  duration: 696.037 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.580 UTC [69] LOG:  duration: 1693.914 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.599 UTC [72] LOG:  duration: 3013.939 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.811 UTC [70] LOG:  duration: 1436.738 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:00.821 UTC [71] LOG:  duration: 1449.432 ms  execute <unnamed>: SELECT title FROM books WHERE title ILIKE $1 LIMIT 10
+db-1  | 2026-11-27 11:33:15.796 UTC [64] LOG:  duration: 250.861 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:19.327 UTC [71] LOG:  duration: 1079.134 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:19.746 UTC [116] LOG:  duration: 215.219 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:33:19.831 UTC [104] LOG:  duration: 498.715 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:20.034 UTC [71] LOG:  duration: 510.443 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:20.531 UTC [120] LOG:  duration: 403.260 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:20.540 UTC [104] LOG:  duration: 303.815 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:33:20.744 UTC [119] LOG:  duration: 799.289 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:21.327 UTC [64] LOG:  duration: 2842.990 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:21.330 UTC [116] LOG:  duration: 1501.943 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:21.825 UTC [104] LOG:  duration: 1283.056 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:22.029 UTC [71] LOG:  duration: 889.291 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:22.334 UTC [116] LOG:  duration: 511.100 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:22.340 UTC [132] LOG:  duration: 811.968 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:22.429 UTC [64] LOG:  duration: 794.490 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:22.450 UTC [119] LOG:  duration: 405.584 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:22.522 UTC [111] LOG:  duration: 3288.671 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:22.892 UTC [120] LOG:  duration: 2058.864 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:26.543 UTC [120] LOG:  duration: 297.107 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:26.556 UTC [119] LOG:  duration: 551.054 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:27.761 UTC [119] LOG:  duration: 232.577 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:28.276 UTC [120] LOG:  duration: 540.796 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:31.831 UTC [120] LOG:  duration: 846.009 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:32.531 UTC [120] LOG:  duration: 566.876 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:33.022 UTC [120] LOG:  duration: 290.273 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:33.224 UTC [119] LOG:  duration: 1975.951 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:33.335 UTC [111] LOG:  duration: 595.869 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:33.432 UTC [233] LOG:  duration: 202.252 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:33:34.337 UTC [233] LOG:  duration: 903.791 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:34.536 UTC [64] LOG:  duration: 2704.910 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:34.639 UTC [111] LOG:  duration: 300.161 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:34.669 UTC [132] LOG:  duration: 2541.728 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:35.884 UTC [132] LOG:  duration: 370.921 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:37.477 UTC [111] LOG:  duration: 231.055 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:38.171 UTC [132] LOG:  duration: 423.444 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:40.467 UTC [111] LOG:  duration: 475.781 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:42.174 UTC [132] LOG:  duration: 412.718 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:42.681 UTC [132] LOG:  duration: 448.116 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:45.755 UTC [111] LOG:  duration: 230.598 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:49.238 UTC [111] LOG:  duration: 987.902 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:49.922 UTC [384] LOG:  duration: 384.773 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:33:50.035 UTC [111] LOG:  duration: 671.982 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:50.036 UTC [381] LOG:  duration: 616.546 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:50.533 UTC [381] LOG:  duration: 300.700 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:33:50.533 UTC [386] LOG:  duration: 481.905 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:50.537 UTC [385] LOG:  duration: 609.217 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:51.526 UTC [132] LOG:  duration: 3038.545 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:51.541 UTC [384] LOG:  duration: 1610.165 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:51.630 UTC [381] LOG:  duration: 1094.824 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:51.927 UTC [64] LOG:  duration: 2882.659 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:52.036 UTC [385] LOG:  duration: 996.295 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:52.134 UTC [384] LOG:  duration: 414.684 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:52.219 UTC [381] LOG:  duration: 480.748 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:52.242 UTC [386] LOG:  duration: 522.565 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:52.252 UTC [64] LOG:  duration: 224.332 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:52.673 UTC [111] LOG:  duration: 1754.281 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:56.529 UTC [64] LOG:  duration: 283.970 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:56.564 UTC [111] LOG:  duration: 553.089 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:57.762 UTC [111] LOG:  duration: 232.196 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:33:58.284 UTC [381] LOG:  duration: 548.533 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:02.028 UTC [381] LOG:  duration: 1038.666 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:02.731 UTC [381] LOG:  duration: 496.597 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:02.740 UTC [491] LOG:  duration: 207.043 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:03.136 UTC [491] LOG:  duration: 209.965 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:03.548 UTC [111] LOG:  duration: 2302.758 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:03.619 UTC [492] LOG:  duration: 687.732 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:03.627 UTC [490] LOG:  duration: 395.963 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:04.432 UTC [491] LOG:  duration: 200.987 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:04.547 UTC [490] LOG:  duration: 917.959 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:04.836 UTC [64] LOG:  duration: 3006.815 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:04.845 UTC [491] LOG:  duration: 411.861 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:04.938 UTC [386] LOG:  duration: 2814.573 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:05.875 UTC [491] LOG:  duration: 360.628 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:07.468 UTC [386] LOG:  duration: 225.518 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:08.234 UTC [386] LOG:  duration: 483.273 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:10.442 UTC [491] LOG:  duration: 453.865 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:12.236 UTC [386] LOG:  duration: 463.347 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:12.676 UTC [491] LOG:  duration: 442.003 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:15.635 UTC [491] LOG:  duration: 885.537 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:16.041 UTC [386] LOG:  duration: 1005.139 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:16.150 UTC [490] LOG:  duration: 390.862 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:16.151 UTC [491] LOG:  duration: 402.291 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:16.568 UTC [612] LOG:  duration: 429.706 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:19.183 UTC [612] LOG:  duration: 440.427 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:19.688 UTC [612] LOG:  duration: 203.131 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:20.223 UTC [612] LOG:  duration: 479.585 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:20.645 UTC [612] LOG:  duration: 398.673 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:20.779 UTC [490] LOG:  duration: 747.254 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:22.135 UTC [612] LOG:  duration: 367.994 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:23.259 UTC [612] LOG:  duration: 265.183 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:24.723 UTC [490] LOG:  duration: 1489.475 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:25.443 UTC [706] LOG:  duration: 404.297 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:25.638 UTC [702] LOG:  duration: 701.006 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:26.042 UTC [707] LOG:  duration: 713.007 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:26.046 UTC [612] LOG:  duration: 2522.642 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:26.140 UTC [708] LOG:  duration: 497.090 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:26.328 UTC [694] LOG:  duration: 1799.799 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:26.533 UTC [709] LOG:  duration: 498.082 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:26.739 UTC [706] LOG:  duration: 1290.307 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:26.932 UTC [490] LOG:  duration: 2195.785 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:27.029 UTC [702] LOG:  duration: 1194.705 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:27.135 UTC [708] LOG:  duration: 212.778 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:27.148 UTC [491] LOG:  duration: 3030.627 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:27.622 UTC [386] LOG:  duration: 3888.225 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:28.337 UTC [707] LOG:  duration: 2213.819 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:28.443 UTC [490] LOG:  duration: 211.685 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:28.834 UTC [707] LOG:  duration: 307.914 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:29.132 UTC [708] LOG:  duration: 395.229 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:29.134 UTC [386] LOG:  duration: 1384.488 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:29.737 UTC [612] LOG:  duration: 3293.356 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:29.845 UTC [707] LOG:  duration: 305.846 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:30.150 UTC [490] LOG:  duration: 1704.876 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:30.319 UTC [386] LOG:  duration: 993.627 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:30.634 UTC [707] LOG:  duration: 594.499 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:31.226 UTC [707] LOG:  duration: 390.483 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:31.241 UTC [612] LOG:  duration: 202.303 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:31.949 UTC [612] LOG:  duration: 207.982 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:32.022 UTC [702] LOG:  duration: 493.553 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:32.035 UTC [491] LOG:  duration: 4294.462 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:32.139 UTC [707] LOG:  duration: 897.702 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:32.746 UTC [612] LOG:  duration: 718.578 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:33.034 UTC [491] LOG:  duration: 707.391 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:33.348 UTC [491] LOG:  duration: 311.264 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:33.728 UTC [707] LOG:  duration: 1097.596 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:33.737 UTC [702] LOG:  duration: 1514.525 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:33.824 UTC [706] LOG:  duration: 5798.109 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:34.333 UTC [702] LOG:  duration: 506.536 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:34.827 UTC [707] LOG:  duration: 281.150 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:35.024 UTC [706] LOG:  duration: 995.936 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:36.228 UTC [694] LOG:  duration: 9690.004 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:36.443 UTC [694] LOG:  duration: 211.897 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:36.945 UTC [702] LOG:  duration: 216.190 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:37.450 UTC [706] LOG:  duration: 427.554 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:37.937 UTC [694] LOG:  duration: 1490.832 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:37.938 UTC [707] LOG:  duration: 296.418 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:38.233 UTC [694] LOG:  duration: 292.303 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:38.336 UTC [706] LOG:  duration: 884.612 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:38.727 UTC [490] LOG:  duration: 8400.122 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:38.736 UTC [706] LOG:  duration: 206.142 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:39.037 UTC [612] LOG:  duration: 5811.330 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:39.731 UTC [694] LOG:  duration: 1402.132 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:39.738 UTC [490] LOG:  duration: 796.288 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:39.924 UTC [702] LOG:  duration: 2973.527 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:40.030 UTC [707] LOG:  duration: 895.733 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:40.037 UTC [612] LOG:  duration: 905.312 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:40.042 UTC [694] LOG:  duration: 209.936 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:40.249 UTC [490] LOG:  duration: 406.801 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:40.329 UTC [706] LOG:  duration: 1590.606 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:40.526 UTC [386] LOG:  duration: 9892.828 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:41.340 UTC [706] LOG:  duration: 295.000 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:41.527 UTC [491] LOG:  duration: 5688.825 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:41.835 UTC [386] LOG:  duration: 1213.421 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:42.246 UTC [612] LOG:  duration: 219.107 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:42.248 UTC [707] LOG:  duration: 1505.772 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:42.735 UTC [708] LOG:  duration: 13597.928 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:42.835 UTC [707] LOG:  duration: 299.365 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:43.031 UTC [706] LOG:  duration: 1294.543 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:43.139 UTC [709] LOG:  duration: 13996.084 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:43.429 UTC [707] LOG:  duration: 412.575 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:43.827 UTC [706] LOG:  duration: 594.700 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:44.028 UTC [709] LOG:  duration: 389.005 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:44.324 UTC [708] LOG:  duration: 277.337 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:44.943 UTC [708] LOG:  duration: 206.505 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:45.038 UTC [491] LOG:  duration: 3097.207 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:45.133 UTC [702] LOG:  duration: 4589.026 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:45.837 UTC [491] LOG:  duration: 606.996 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:46.729 UTC [702] LOG:  duration: 900.240 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:47.049 UTC [706] LOG:  duration: 3220.527 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:47.127 UTC [490] LOG:  duration: 5784.109 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:47.638 UTC [612] LOG:  duration: 5389.935 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:48.121 UTC [707] LOG:  duration: 4688.697 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:48.121 UTC [612] LOG:  duration: 476.148 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:48.327 UTC [612] LOG:  duration: 202.401 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:48.740 UTC [702] LOG:  duration: 1298.490 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:49.042 UTC [702] LOG:  duration: 297.063 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:49.046 UTC [612] LOG:  duration: 291.618 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:50.939 UTC [708] LOG:  duration: 5991.342 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:51.438 UTC [702] LOG:  duration: 2018.499 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:51.529 UTC [694] LOG:  duration: 9195.867 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:51.736 UTC [491] LOG:  duration: 5806.028 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:51.927 UTC [612] LOG:  duration: 2691.668 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:51.940 UTC [490] LOG:  duration: 4706.050 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:52.026 UTC [708] LOG:  duration: 1083.337 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:52.242 UTC [491] LOG:  duration: 302.190 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:52.427 UTC [702] LOG:  duration: 497.091 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:52.845 UTC [490] LOG:  duration: 516.790 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:53.018 UTC [708] LOG:  duration: 989.001 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:53.539 UTC [709] LOG:  duration: 8904.358 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:53.727 UTC [490] LOG:  duration: 496.998 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:53.840 UTC [708] LOG:  duration: 317.692 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:54.141 UTC [612] LOG:  duration: 2206.215 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:54.226 UTC [707] LOG:  duration: 6090.197 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:54.534 UTC [612] LOG:  duration: 209.409 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:54.637 UTC [694] LOG:  duration: 2605.509 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:54.844 UTC [708] LOG:  duration: 913.441 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:54.848 UTC [490] LOG:  duration: 1008.879 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:55.027 UTC [706] LOG:  duration: 7898.241 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:55.035 UTC [694] LOG:  duration: 291.170 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:55.228 UTC [612] LOG:  duration: 601.437 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:55.831 UTC [709] LOG:  duration: 2084.832 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:55.941 UTC [706] LOG:  duration: 622.701 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:56.240 UTC [490] LOG:  duration: 1003.648 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:56.327 UTC [694] LOG:  duration: 1288.258 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:57.045 UTC [706] LOG:  duration: 216.972 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:57.135 UTC [612] LOG:  duration: 1518.156 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:57.832 UTC [490] LOG:  duration: 314.091 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:58.034 UTC [709] LOG:  duration: 296.983 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:34:58.128 UTC [386] LOG:  duration: 14191.338 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:58.133 UTC [694] LOG:  duration: 1091.512 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:58.442 UTC [490] LOG:  duration: 605.717 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:59.131 UTC [612] LOG:  duration: 804.026 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:59.234 UTC [702] LOG:  duration: 6487.047 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:34:59.438 UTC [694] LOG:  duration: 200.569 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:00.237 UTC [694] LOG:  duration: 797.167 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:00.340 UTC [612] LOG:  duration: 313.434 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:00.347 UTC [702] LOG:  duration: 921.354 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:00.827 UTC [707] LOG:  duration: 5700.482 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:01.231 UTC [702] LOG:  duration: 206.968 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:01.744 UTC [706] LOG:  duration: 4309.189 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:01.825 UTC [702] LOG:  duration: 296.092 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:01.833 UTC [612] LOG:  duration: 1488.239 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:01.922 UTC [694] LOG:  duration: 884.066 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:02.238 UTC [707] LOG:  duration: 417.471 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:02.529 UTC [612] LOG:  duration: 490.956 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:02.640 UTC [702] LOG:  duration: 812.350 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:02.836 UTC [708] LOG:  duration: 6503.069 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:03.240 UTC [707] LOG:  duration: 218.573 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:03.249 UTC [708] LOG:  duration: 278.953 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:04.338 UTC [708] LOG:  duration: 201.649 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:05.045 UTC [708] LOG:  duration: 312.542 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:05.047 UTC [694] LOG:  duration: 413.206 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:05.336 UTC [706] LOG:  duration: 299.394 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:05.646 UTC [694] LOG:  duration: 320.470 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:06.447 UTC [706] LOG:  duration: 1100.666 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:06.534 UTC [707] LOG:  duration: 2293.411 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:07.026 UTC [706] LOG:  duration: 295.109 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:07.422 UTC [491] LOG:  duration: 14574.621 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:07.820 UTC [708] LOG:  duration: 2773.644 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:07.946 UTC [491] LOG:  duration: 523.173 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:08.225 UTC [612] LOG:  duration: 4981.207 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:08.228 UTC [694] LOG:  duration: 2388.254 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:08.343 UTC [709] LOG:  duration: 10225.856 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:08.539 UTC [612] LOG:  duration: 300.797 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:08.624 UTC [709] LOG:  duration: 277.547 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:08.821 UTC [706] LOG:  duration: 1483.374 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:08.824 UTC [490] LOG:  duration: 9998.153 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:08.929 UTC [709] LOG:  duration: 293.152 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:09.033 UTC [707] LOG:  duration: 2497.373 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:09.035 UTC [694] LOG:  duration: 696.662 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:09.629 UTC [490] LOG:  duration: 790.742 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:09.932 UTC [490] LOG:  duration: 201.654 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:09.934 UTC [694] LOG:  duration: 493.472 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:10.138 UTC [707] LOG:  duration: 1011.289 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:10.139 UTC [702] LOG:  duration: 6401.051 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:10.238 UTC [490] LOG:  duration: 203.184 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:10.530 UTC [694] LOG:  duration: 590.911 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:10.531 UTC [707] LOG:  duration: 299.845 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:10.538 UTC [386] LOG:  duration: 12000.660 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:10.929 UTC [709] LOG:  duration: 1902.052 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:10.929 UTC [612] LOG:  duration: 2102.023 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:11.029 UTC [702] LOG:  duration: 704.313 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:11.031 UTC [694] LOG:  duration: 299.805 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:11.126 UTC [386] LOG:  duration: 585.877 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:11.540 UTC [491] LOG:  duration: 3505.437 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:12.030 UTC [491] LOG:  duration: 286.073 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:12.136 UTC [709] LOG:  duration: 410.327 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:12.428 UTC [709] LOG:  duration: 286.979 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:12.838 UTC [491] LOG:  duration: 803.792 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:12.946 UTC [386] LOG:  duration: 403.991 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:13.437 UTC [386] LOG:  duration: 489.504 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:13.629 UTC [702] LOG:  duration: 1899.934 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:14.727 UTC [612] LOG:  duration: 1592.936 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:14.841 UTC [490] LOG:  duration: 4601.315 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:15.340 UTC [490] LOG:  duration: 210.829 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:15.540 UTC [694] LOG:  duration: 4508.409 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:15.719 UTC [702] LOG:  duration: 476.119 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:15.724 UTC [386] LOG:  duration: 1595.700 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:15.741 UTC [706] LOG:  duration: 6915.837 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:15.834 UTC [709] LOG:  duration: 1490.023 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:15.943 UTC [490] LOG:  duration: 401.983 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:16.725 UTC [386] LOG:  duration: 478.357 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:16.834 UTC [706] LOG:  duration: 296.205 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:17.038 UTC [386] LOG:  duration: 297.032 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:17.541 UTC [709] LOG:  duration: 307.792 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:17.633 UTC [612] LOG:  duration: 2796.047 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:17.932 UTC [709] LOG:  duration: 389.874 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:18.337 UTC [612] LOG:  duration: 702.033 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:18.346 UTC [702] LOG:  duration: 2624.919 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:18.742 UTC [386] LOG:  duration: 1312.655 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.228 UTC [386] LOG:  duration: 397.693 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:19.232 UTC [490] LOG:  duration: 3286.770 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.352 UTC [612] LOG:  duration: 904.092 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.436 UTC [707] LOG:  duration: 8708.379 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.440 UTC [702] LOG:  duration: 907.716 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.627 UTC [491] LOG:  duration: 5994.990 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.821 UTC [709] LOG:  duration: 1795.647 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.836 UTC [490] LOG:  duration: 206.822 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.927 UTC [612] LOG:  duration: 574.774 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:19.947 UTC [706] LOG:  duration: 3111.231 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:20.044 UTC [707] LOG:  duration: 223.401 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:20.136 UTC [702] LOG:  duration: 693.016 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:21.438 UTC [694] LOG:  duration: 4199.651 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:21.443 UTC [708] LOG:  duration: 13412.051 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:21.646 UTC [386] LOG:  duration: 297.327 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:21.758 UTC [612] LOG:  duration: 1624.220 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:22.053 UTC [702] LOG:  duration: 1801.949 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:22.142 UTC [386] LOG:  duration: 388.309 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:24.635 UTC [386] LOG:  duration: 1144.016 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:25.240 UTC [612] LOG:  duration: 479.011 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:25.242 UTC [707] LOG:  duration: 210.110 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:25.743 UTC [694] LOG:  duration: 408.727 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:25.748 UTC [490] LOG:  duration: 222.791 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:26.028 UTC [702] LOG:  duration: 2280.791 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:26.136 UTC [612] LOG:  duration: 396.642 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:26.229 UTC [707] LOG:  duration: 985.089 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:27.136 UTC [707] LOG:  duration: 799.539 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:27.252 UTC [706] LOG:  duration: 228.173 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:27.628 UTC [490] LOG:  duration: 1878.702 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:27.737 UTC [694] LOG:  duration: 1108.583 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:28.121 UTC [707] LOG:  duration: 304.783 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:28.437 UTC [702] LOG:  duration: 1601.056 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:28.618 UTC [708] LOG:  duration: 4382.484 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:28.626 UTC [386] LOG:  duration: 3802.768 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:29.221 UTC [708] LOG:  duration: 481.119 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:29.331 UTC [612] LOG:  duration: 3192.837 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:29.744 UTC [491] LOG:  duration: 1106.147 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:29.834 UTC [612] LOG:  duration: 309.460 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:29.948 UTC [386] LOG:  duration: 1117.706 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:30.346 UTC [708] LOG:  duration: 800.804 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:31.025 UTC [491] LOG:  duration: 783.757 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:31.247 UTC [706] LOG:  duration: 3912.473 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:31.248 UTC [612] LOG:  duration: 231.666 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:32.023 UTC [491] LOG:  duration: 588.612 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:32.740 UTC [708] LOG:  duration: 204.214 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:33.439 UTC [708] LOG:  duration: 210.637 ms  execute <unnamed>: SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+db-1  | 2026-11-27 11:35:33.526 UTC [702] LOG:  duration: 4201.200 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:33.741 UTC [706] LOG:  duration: 714.601 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:33.848 UTC [707] LOG:  duration: 5724.355 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:33.941 UTC [612] LOG:  duration: 2691.075 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:34.236 UTC [612] LOG:  duration: 202.702 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:34.249 UTC [702] LOG:  duration: 512.905 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:34.843 UTC [694] LOG:  duration: 4899.696 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:35.153 UTC [491] LOG:  duration: 2914.953 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:35.314 UTC [702] LOG:  duration: 683.839 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:35.706 UTC [491] LOG:  duration: 206.419 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:37.037 UTC [702] LOG:  duration: 548.916 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:38.162 UTC [702] LOG:  duration: 397.744 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:38.969 UTC [702] LOG:  duration: 451.152 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:39.192 UTC [491] LOG:  duration: 451.078 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:40.519 UTC [491] LOG:  duration: 241.773 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:41.966 UTC [702] LOG:  duration: 476.936 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+db-1  | 2026-11-27 11:35:42.688 UTC [702] LOG:  duration: 452.023 ms  execute <unnamed>: SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop

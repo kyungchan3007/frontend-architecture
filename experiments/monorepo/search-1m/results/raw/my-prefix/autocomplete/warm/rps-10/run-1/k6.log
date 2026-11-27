@@ -1,0 +1,18 @@
+ Container book-search-bench-k6-run-8f47989fb07a Creating 
+ Container book-search-bench-k6-run-8f47989fb07a Created 
+time="2026-11-27T11:55:46Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:55:49Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:55:49Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:55:50Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:56:02Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:56:06Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:56:07Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:56:13Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:56:18Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:56:19Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:56:24Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:56:31Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:56:31Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:56:44Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:56:45Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:56:53Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"

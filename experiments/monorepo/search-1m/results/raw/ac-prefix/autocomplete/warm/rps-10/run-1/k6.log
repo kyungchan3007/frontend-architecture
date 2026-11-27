@@ -1,0 +1,12 @@
+ Container book-search-bench-k6-run-1d0bca28e7d8 Creating 
+ Container book-search-bench-k6-run-1d0bca28e7d8 Created 
+time="2026-11-27T11:34:35Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:34:38Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:34:38Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:34:40Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:34:53Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:35:02Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:35:07Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EC%9D%B4\": request timeout"
+time="2026-11-27T11:35:08Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:35:08Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
+time="2026-11-27T11:35:17Z" level=warning msg="Request Failed" error="Get \"http://web:3000/api/autocomplete?q=%EA%B9%80\": request timeout"
