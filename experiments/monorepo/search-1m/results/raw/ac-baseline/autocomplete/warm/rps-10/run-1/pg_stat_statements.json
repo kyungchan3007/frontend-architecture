@@ -1,0 +1,2 @@
+[{"query":"SELECT title FROM books WHERE title ILIKE $1 LIMIT $2","calls":960,"total_ms":990088.9,"mean_ms":1031.34,"rows":7708,"shared_blks_read":1078303,"shared_blks_hit":6959659}, 
+ {"query":"SELECT name FROM authors WHERE name ILIKE $1 LIMIT $2","calls":861,"total_ms":325197.0,"mean_ms":377.70,"rows":5170,"shared_blks_read":0,"shared_blks_hit":969648}]

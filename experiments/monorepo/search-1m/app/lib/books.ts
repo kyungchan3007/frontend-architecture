@@ -9,8 +9,112 @@ export function escapeLike(s: string): string {
 
 export type AutocompleteItem = { type: "title" | "author"; text: string };
 
+// 자동완성 방식 (#90). 같은 코드로 번갈아 측정하려고 설정으로 고른다. 기준선은 지우지 않고 남긴다
+// - baseline: 기준선 (제목 · 저자 ILIKE 'q%', 인덱스 없음, 정렬 없음)
+// - prefix: 도서 표 + lower() 접두 인덱스, 앞부분이 맞는 것을 전부 모아 "정확히 같은 것 → 인기순" 10개
+//   (DB: db/scenarios/ac_prefix_up.sql)
+// - table: 자동완성 전용 표(구체화된 뷰), 인기도를 미리 계산해 둠 (DB: db/scenarios/ac_table_up.sql)
+// - jamo: table + 자모 칸. 치는 도중의 글자("팡")로도 찾음 (DB: db/scenarios/ac_jamo_up.sql)
+export type AutocompleteMode = "baseline" | "prefix" | "table" | "jamo";
+const MODES: AutocompleteMode[] = ["baseline", "prefix", "table", "jamo"];
+export const AUTOCOMPLETE_MODE: AutocompleteMode = MODES.includes(process.env.AUTOCOMPLETE_MODE as AutocompleteMode)
+  ? (process.env.AUTOCOMPLETE_MODE as AutocompleteMode)
+  : "baseline";
+export const AUTOCOMPLETE_LIMIT = 10;
+
 export async function autocomplete(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
   if (!q) return { query: q, items: [] };
+  if (AUTOCOMPLETE_MODE === "prefix") return autocompletePrefix(q);
+  if (AUTOCOMPLETE_MODE === "table") return autocompleteTable(q);
+  if (AUTOCOMPLETE_MODE === "jamo") return autocompleteJamo(q);
+  return autocompleteBaseline(q);
+}
+
+// jamo: 입력도 같은 DB 함수 jamo()로 쪼개서 자모 칸의 앞부분과 비교한다 (저장 · 입력 규칙을 한 곳에)
+// LIKE의 특수 문자(\ % _)는 쪼갠 뒤에 escape 한다. 정확히 같은 것 → 인기순은 table과 같다
+async function autocompleteJamo(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
+  const lowered = q.toLowerCase();
+  const rows = await dq<{ type: "title" | "author"; text: string }>(
+    "자모 표 후보",
+    `SELECT type, text FROM autocomplete_terms_jamo
+     WHERE jamo_text LIKE replace(replace(replace(jamo($1), '\\', '\\\\'), '%', '\\%'), '_', '\\_') || '%'
+     ORDER BY lower_text = $1 DESC, pop DESC, text
+     LIMIT ${AUTOCOMPLETE_LIMIT * 2}`,
+    [lowered],
+  );
+  const seen = new Set<string>();
+  const items: AutocompleteItem[] = [];
+  for (const r of rows.rows) {
+    if (seen.has(r.text)) continue;
+    seen.add(r.text);
+    items.push({ type: r.type, text: r.text });
+  }
+  return { query: q, items: items.slice(0, AUTOCOMPLETE_LIMIT) };
+}
+
+// table: 전용 표 하나에서 찾는다. 저자 인기도 합을 미리 계산해 두어, prefix의 표 세 개 잇기가 없다
+// 제목과 저자가 같은 글자면(예: 한강) 정렬 뒤 하나만 남기려고 넉넉히 가져온다
+async function autocompleteTable(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
+  const lowered = q.toLowerCase();
+  const rows = await dq<{ type: "title" | "author"; text: string }>(
+    "전용 표 후보",
+    `SELECT type, text FROM autocomplete_terms
+     WHERE lower_text LIKE $1
+     ORDER BY lower_text = $2 DESC, pop DESC, text
+     LIMIT ${AUTOCOMPLETE_LIMIT * 2}`,
+    [escapeLike(lowered) + "%", lowered],
+  );
+  const seen = new Set<string>();
+  const items: AutocompleteItem[] = [];
+  for (const r of rows.rows) {
+    if (seen.has(r.text)) continue;
+    seen.add(r.text);
+    items.push({ type: r.type, text: r.text });
+  }
+  return { query: q, items: items.slice(0, AUTOCOMPLETE_LIMIT) };
+}
+
+// prefix: 접두 인덱스(lower(x) text_pattern_ops)는 LIKE 'q%'에만 쓰여서, 대소문자는 양쪽을 lower()로 맞춘다
+// 같은 제목 · 저자 이름이 여러 권이면 한 번만 보여 주고, 인기도는 제목은 가장 높은 책, 저자는 그 저자 책들의 합
+async function autocompletePrefix(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
+  const lowered = q.toLowerCase();
+  const pattern = escapeLike(lowered) + "%";
+  const titles = await dq<{ text: string; exact: boolean; pop: string }>(
+    "제목 후보",
+    `SELECT title AS text, lower(title) = $2 AS exact, max(popularity) AS pop
+     FROM books WHERE lower(title) LIKE $1
+     GROUP BY title
+     ORDER BY exact DESC, pop DESC, title
+     LIMIT ${AUTOCOMPLETE_LIMIT}`,
+    [pattern, lowered],
+  );
+  const authors = await dq<{ text: string; exact: boolean; pop: string }>(
+    "저자 후보",
+    `SELECT a.name AS text, lower(a.name) = $2 AS exact, sum(b.popularity) AS pop
+     FROM authors a
+     JOIN book_authors ba ON ba.author_id = a.id
+     JOIN books b ON b.id = ba.book_id
+     WHERE lower(a.name) LIKE $1
+     GROUP BY a.name
+     ORDER BY exact DESC, pop DESC, a.name
+     LIMIT ${AUTOCOMPLETE_LIMIT}`,
+    [pattern, lowered],
+  );
+  const merged = [
+    ...titles.rows.map((r) => ({ type: "title" as const, text: r.text, exact: r.exact, pop: Number(r.pop) })),
+    ...authors.rows.map((r) => ({ type: "author" as const, text: r.text, exact: r.exact, pop: Number(r.pop) })),
+  ].sort((a, b) => Number(b.exact) - Number(a.exact) || b.pop - a.pop);
+  const seen = new Set<string>();
+  const items: AutocompleteItem[] = [];
+  for (const it of merged) {
+    if (seen.has(it.text)) continue;
+    seen.add(it.text);
+    items.push({ type: it.type, text: it.text });
+  }
+  return { query: q, items: items.slice(0, AUTOCOMPLETE_LIMIT) };
+}
+
+async function autocompleteBaseline(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
   const pattern = escapeLike(q) + "%";
   const titles = await dq<{ title: string }>(
     "제목 후보",
