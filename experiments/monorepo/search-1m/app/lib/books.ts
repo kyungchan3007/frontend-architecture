@@ -14,18 +14,42 @@ export type AutocompleteItem = { type: "title" | "author"; text: string };
 // - prefix: 도서 표 + lower() 접두 인덱스, 앞부분이 맞는 것을 전부 모아 "정확히 같은 것 → 인기순" 10개
 //   (DB: db/scenarios/ac_prefix_up.sql)
 // - table: 자동완성 전용 표(구체화된 뷰), 인기도를 미리 계산해 둠 (DB: db/scenarios/ac_table_up.sql)
-export type AutocompleteMode = "baseline" | "prefix" | "table";
-export const AUTOCOMPLETE_MODE: AutocompleteMode =
-  process.env.AUTOCOMPLETE_MODE === "prefix" || process.env.AUTOCOMPLETE_MODE === "table"
-    ? process.env.AUTOCOMPLETE_MODE
-    : "baseline";
+// - jamo: table + 자모 칸. 치는 도중의 글자("팡")로도 찾음 (DB: db/scenarios/ac_jamo_up.sql)
+export type AutocompleteMode = "baseline" | "prefix" | "table" | "jamo";
+const MODES: AutocompleteMode[] = ["baseline", "prefix", "table", "jamo"];
+export const AUTOCOMPLETE_MODE: AutocompleteMode = MODES.includes(process.env.AUTOCOMPLETE_MODE as AutocompleteMode)
+  ? (process.env.AUTOCOMPLETE_MODE as AutocompleteMode)
+  : "baseline";
 export const AUTOCOMPLETE_LIMIT = 10;
 
 export async function autocomplete(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
   if (!q) return { query: q, items: [] };
   if (AUTOCOMPLETE_MODE === "prefix") return autocompletePrefix(q);
   if (AUTOCOMPLETE_MODE === "table") return autocompleteTable(q);
+  if (AUTOCOMPLETE_MODE === "jamo") return autocompleteJamo(q);
   return autocompleteBaseline(q);
+}
+
+// jamo: 입력도 같은 DB 함수 jamo()로 쪼개서 자모 칸의 앞부분과 비교한다 (저장 · 입력 규칙을 한 곳에)
+// LIKE의 특수 문자(\ % _)는 쪼갠 뒤에 escape 한다. 정확히 같은 것 → 인기순은 table과 같다
+async function autocompleteJamo(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
+  const lowered = q.toLowerCase();
+  const rows = await dq<{ type: "title" | "author"; text: string }>(
+    "자모 표 후보",
+    `SELECT type, text FROM autocomplete_terms_jamo
+     WHERE jamo_text LIKE replace(replace(replace(jamo($1), '\\', '\\\\'), '%', '\\%'), '_', '\\_') || '%'
+     ORDER BY lower_text = $1 DESC, pop DESC, text
+     LIMIT ${AUTOCOMPLETE_LIMIT * 2}`,
+    [lowered],
+  );
+  const seen = new Set<string>();
+  const items: AutocompleteItem[] = [];
+  for (const r of rows.rows) {
+    if (seen.has(r.text)) continue;
+    seen.add(r.text);
+    items.push({ type: r.type, text: r.text });
+  }
+  return { query: q, items: items.slice(0, AUTOCOMPLETE_LIMIT) };
 }
 
 // table: 전용 표 하나에서 찾는다. 저자 인기도 합을 미리 계산해 두어, prefix의 표 세 개 잇기가 없다

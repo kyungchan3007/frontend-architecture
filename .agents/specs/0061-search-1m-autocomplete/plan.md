@@ -12,6 +12,7 @@
 - DB 변경은 db/scenarios/ac_*_up.sql · _down.sql 로 짝을 맞춤 (가정)
 - 검색창: AUTOCOMPLETE_CLIENT=baseline | debounce | cancel, 한글 조합 중에도 debounce로 요청 (확인됨: 지금 고치자)
 - C안: 모든 제목 · 저자를 담은 구체화된 뷰 autocomplete_terms, REFRESH CONCURRENTLY로 갱신 (확인됨: A 전부 담기, B 구체화된 뷰)
+- 자모: DB 함수 jamo() 하나로 저장 · 입력을 두벌식 누르는 순서로 쪼갬, 자모용 표 autocomplete_terms_jamo를 따로, AUTOCOMPLETE_MODE=jamo (확인됨: A 자모 분해, A DB 함수 하나, B 따로 만들기)
 
 ## 파일 계획
 - experiments/monorepo/search-1m/app/lib/books.ts
