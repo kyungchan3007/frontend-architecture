@@ -1,0 +1,1 @@
+[{"query":"SELECT type, text FROM autocomplete_terms_popular\n     WHERE jamo_text LIKE replace(replace(replace(jamo($1), $2, $3), $4, $5), $6, $7) || $8\n     ORDER BY lower_text = $1 DESC, pop DESC, text\n     LIMIT $9","calls":510,"total_ms":384.7,"mean_ms":0.75,"rows":6666,"shared_blks_read":114,"shared_blks_hit":120637}]

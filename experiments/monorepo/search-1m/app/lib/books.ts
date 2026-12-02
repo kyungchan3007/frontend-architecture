@@ -15,8 +15,9 @@ export type AutocompleteItem = { type: "title" | "author"; text: string };
 //   (DB: db/scenarios/ac_prefix_up.sql)
 // - table: 자동완성 전용 표(구체화된 뷰), 인기도를 미리 계산해 둠 (DB: db/scenarios/ac_table_up.sql)
 // - jamo: table + 자모 칸. 치는 도중의 글자("팡")로도 찾음 (DB: db/scenarios/ac_jamo_up.sql)
-export type AutocompleteMode = "baseline" | "prefix" | "table" | "jamo";
-const MODES: AutocompleteMode[] = ["baseline", "prefix", "table", "jamo"];
+// - popular: jamo와 같은 검색·정렬, 제목·저자별 인기 상위 비율만 저장 (ac_popular_up.sql)
+export type AutocompleteMode = "baseline" | "prefix" | "table" | "jamo" | "popular";
+const MODES: AutocompleteMode[] = ["baseline", "prefix", "table", "jamo", "popular"];
 export const AUTOCOMPLETE_MODE: AutocompleteMode = MODES.includes(process.env.AUTOCOMPLETE_MODE as AutocompleteMode)
   ? (process.env.AUTOCOMPLETE_MODE as AutocompleteMode)
   : "baseline";
@@ -26,7 +27,7 @@ export async function autocomplete(q: string): Promise<{ query: string; items: A
   if (!q) return { query: q, items: [] };
   if (AUTOCOMPLETE_MODE === "prefix") return autocompletePrefix(q);
   if (AUTOCOMPLETE_MODE === "table") return autocompleteTable(q);
-  if (AUTOCOMPLETE_MODE === "jamo") return autocompleteJamo(q);
+  if (AUTOCOMPLETE_MODE === "jamo" || AUTOCOMPLETE_MODE === "popular") return autocompleteJamo(q);
   return autocompleteBaseline(q);
 }
 
@@ -35,8 +36,8 @@ export async function autocomplete(q: string): Promise<{ query: string; items: A
 async function autocompleteJamo(q: string): Promise<{ query: string; items: AutocompleteItem[] }> {
   const lowered = q.toLowerCase();
   const rows = await dq<{ type: "title" | "author"; text: string }>(
-    "자모 표 후보",
-    `SELECT type, text FROM autocomplete_terms_jamo
+    AUTOCOMPLETE_MODE === "popular" ? "인기 상위 자모 후보" : "자모 표 후보",
+    `SELECT type, text FROM ${AUTOCOMPLETE_MODE === "popular" ? "autocomplete_terms_popular" : "autocomplete_terms_jamo"}
      WHERE jamo_text LIKE replace(replace(replace(jamo($1), '\\', '\\\\'), '%', '\\%'), '_', '\\_') || '%'
      ORDER BY lower_text = $1 DESC, pop DESC, text
      LIMIT ${AUTOCOMPLETE_LIMIT * 2}`,

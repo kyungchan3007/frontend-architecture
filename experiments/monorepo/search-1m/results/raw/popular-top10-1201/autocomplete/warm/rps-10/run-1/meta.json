@@ -1,0 +1,14 @@
+{
+ "at": "2026-12-01T07:56:15.327Z",
+ "bench_sha256": "c9107b0200bcd15b684eb4568d0c5f256d79930d9890a4c3987769ae367beb80",
+ "commit": "5c27f852515754ed1cf164af18633d656e77da4d",
+ "host_load_1m": 1.64697265625,
+ "target": "autocomplete",
+ "rate": 10,
+ "rep": 1,
+ "cache": "warm",
+ "warmup": "30s",
+ "duration": "2m",
+ "baseUrl": "http://web:3000",
+ "bench_lock": "c9107b0200bcd15b684eb4568d0c5f256d79930d9890a4c3987769ae367beb80"
+}
