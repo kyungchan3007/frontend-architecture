@@ -1,0 +1,45 @@
+{
+  "at": "2026-12-01T06:56:11.734Z",
+  "mode": "popular",
+  "kind": "snapshot",
+  "keep_percent": 10,
+  "candidates": [
+    {
+      "mode": "jamo",
+      "type": "author",
+      "candidates": 301428
+    },
+    {
+      "mode": "jamo",
+      "type": "title",
+      "candidates": 802467
+    },
+    {
+      "mode": "popular",
+      "type": "title",
+      "candidates": 80247
+    },
+    {
+      "mode": "popular",
+      "type": "author",
+      "candidates": 30143
+    }
+  ],
+  "sizes": [
+    {
+      "relname": "autocomplete_terms_popular",
+      "table_bytes": 18874368,
+      "index_bytes": 16023552,
+      "total_bytes": 34914304
+    },
+    {
+      "relname": "autocomplete_terms_jamo",
+      "table_bytes": 190840832,
+      "index_bytes": 164462592,
+      "total_bytes": 355385344
+    }
+  ],
+  "commit": "5c27f852515754ed1cf164af18633d656e77da4d",
+  "working_tree": " M app/lib/books.ts\n M compose.yaml\n?? ../../../.agents/specs/0062-jamo-progress-review/\n?? ../../../.agents/specs/0063-autocomplete-popular/\n?? ../research/01-architecture/crop-ko/\n?? ../research/01-architecture/crop/\n?? ../research/02-why-turborepo/\n?? ../research/03-tailwind-v4/\n?? ../research/04-ui-package/\n?? ../research/05-api-package/\n?? ../research/06-barrel-measure/\n?? ../research/07-generated-duplication/\n?? db/scenarios/ac_popular_down.sql\n?? db/scenarios/ac_popular_up.sql\n?? results/raw/popular-verify-50/\n?? results/raw/popular-verify-full/\n?? results/scenarios/autocomplete-popular.md\n?? scripts/popular.mjs\n?? ../step-2/apps/search/AGENTS.md\n",
+  "note": "실제 검색 로그가 아닌 합성 책 인기도. 전체 검색 품질이 아닌 기존 jamo 후보 보존율."
+}

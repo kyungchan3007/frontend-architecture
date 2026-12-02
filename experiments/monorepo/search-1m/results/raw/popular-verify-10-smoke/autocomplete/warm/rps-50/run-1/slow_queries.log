@@ -1,0 +1,5 @@
+db-1  | 2026-12-01 06:53:26.490 UTC [361] LOG:  duration: 53945.708 ms  statement: CREATE UNIQUE INDEX autocomplete_terms_popular_key ON autocomplete_terms_popular (type, text);
+db-1  | 2026-12-01 06:53:34.630 UTC [361] LOG:  duration: 7939.646 ms  statement: ANALYZE autocomplete_terms_popular;
+db-1  | 2026-12-01 06:55:48.074 UTC [1204] LOG:  duration: 105845.637 ms  statement: CREATE MATERIALIZED VIEW autocomplete_terms_popular AS
+db-1  | 2026-12-01 06:56:02.480 UTC [1204] LOG:  duration: 14405.389 ms  statement: CREATE UNIQUE INDEX autocomplete_terms_popular_key ON autocomplete_terms_popular (type, text);
+db-1  | 2026-12-01 06:56:10.137 UTC [1204] LOG:  duration: 7615.765 ms  statement: ANALYZE autocomplete_terms_popular;
